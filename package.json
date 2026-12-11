@@ -1,0 +1,30 @@
+
+{
+  "name": "studentmanagementapi",
+  "version": "1.0.0",
+  "description": "Student Management REST API using Node.js, Express and MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "student",
+    "management",
+    "rest-api",
+    "nodejs",
+    "mysql"
+  ],
+  "author": "Initha",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.3.0",
+    "mysql2": "^3.26.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
